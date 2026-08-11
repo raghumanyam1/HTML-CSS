@@ -22,8 +22,10 @@ div#second{
     background-color: #1cf71c;
     border:3px solid #ff00ff;
     color: #000000;
+    /*
     float:left;
     clear:left;
+    */
     margin:10px;
 }
 div#third{
